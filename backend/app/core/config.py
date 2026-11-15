@@ -21,6 +21,12 @@ class Settings(BaseSettings):
 
     # CORS
     frontend_origin: str = "http://localhost:5173"
+    frontend_url: str = ""
+
+    @property
+    def canonical_frontend_url(self) -> str:
+        """Returns the canonical frontend URL, preferring the bound FRONTEND_URL if set."""
+        return (self.frontend_url or self.frontend_origin).rstrip("/")
 
     # Cloudinary
     cloudinary_cloud_name: str = ""

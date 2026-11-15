@@ -16,7 +16,7 @@ from app.models.product import Product, ProductStatus, Category
 
 router = APIRouter(tags=["seo"])
 
-SITE_URL = settings.frontend_origin.rstrip("/")
+SITE_URL = getattr(settings, "canonical_frontend_url", settings.frontend_origin.rstrip("/"))
 
 
 @router.get("/robots.txt")

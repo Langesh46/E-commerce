@@ -7,6 +7,18 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/api/(.*)",
+      "destination": "https://elaanji-ecommerce.onrender.com/api/$1"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://elaanji-ecommerce.onrender.com/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "https://elaanji-ecommerce.onrender.com/robots.txt"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
