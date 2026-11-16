@@ -42,15 +42,30 @@ export const HERO_BG_SETTLE = {
 
 const SEEN_KEY = "elaanji:curtainSeen";
 
-// Decided once at module load so the hero reads the same answer on its first render.
-const PLAY = (() => {
+let memoryPlayed = false;
+
+export function shouldPlayIntro() {
   if (typeof window === "undefined") return false;
+  if (memoryPlayed) return false;
   if (window.location.search.includes("intro=1")) return true;
   try {
-    if (sessionStorage.getItem(SEEN_KEY)) return false;
+    if (sessionStorage.getItem(SEEN_KEY)) {
+      memoryPlayed = true;
+      return false;
+    }
   } catch {}
-  return !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-})();
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return false;
+  }
+  return true;
+}
+
+export function markIntroSeen() {
+  memoryPlayed = true;
+  try {
+    sessionStorage.setItem(SEEN_KEY, "1");
+  } catch {}
+}
 
 /* ---------- design (unchanged): ivory silk + magenta/gold saree border ---------- */
 // Copy curtain-assets/border-v.webp and border-h.webp to frontend/public/curtain/
@@ -60,7 +75,7 @@ const MAGENTA = "#cb3080";
 const SIDE_W = "clamp(52px, 6.5vw, 108px)";
 const BAND_H = "clamp(38px, 5vw, 80px)";
 
-if (PLAY && typeof Image !== "undefined") {
+if (typeof window !== "undefined" && typeof Image !== "undefined" && shouldPlayIntro()) {
   [BORDER_V, BORDER_H].forEach((src) => { new Image().src = src; });
 }
 
@@ -119,7 +134,7 @@ function Panel({ side, children, ...motionProps }) {
 /* ---------- hero gate ---------- */
 /** Hero components call this and start their entrance when it flips to true. */
 export function useIntroReady() {
-  const [ready, setReady] = useState(!PLAY);
+  const [ready, setReady] = useState(() => !shouldPlayIntro());
   useEffect(() => {
     if (ready) return;
     const on = () => setReady(true);
@@ -135,7 +150,8 @@ const SHIMMER_BG =
   "linear-gradient(105deg, #14120F 0%, #14120F 43%, #c9993f 47%, #fff1cf 50%, #c9993f 53%, #14120F 57%, #14120F 100%)";
 
 export default function CurtainIntro() {
-  const [phase, setPhase] = useState(PLAY ? "in" : "done"); // in -> open -> done
+  const [shouldPlay] = useState(() => shouldPlayIntro());
+  const [phase, setPhase] = useState(() => (shouldPlay ? "in" : "done")); // in -> open -> done
   const [travel, setTravel] = useState(null);
   const [landed, setLanded] = useState(false);
   const logoRef = useRef(null);
@@ -149,7 +165,7 @@ export default function CurtainIntro() {
   };
 
   const finish = () => {
-    try { sessionStorage.setItem(SEEN_KEY, "1"); } catch {}
+    markIntroSeen();
     cue();
     if (root) delete root.dataset.intro;
     if (typeof document !== "undefined") document.body.style.overflow = "";
@@ -157,17 +173,23 @@ export default function CurtainIntro() {
   };
 
   useLayoutEffect(() => {
-    if (!PLAY) return;
+    if (!shouldPlay) {
+      if (root) delete root.dataset.intro;
+      if (typeof document !== "undefined") document.body.style.overflow = "";
+      return;
+    }
+    // Mark as played so subsequent page changes never replay
+    memoryPlayed = true;
     if (root) root.dataset.intro = "playing";
     if (typeof document !== "undefined") document.body.style.overflow = "hidden";
     return () => {
       if (root) delete root.dataset.intro;
       if (typeof document !== "undefined") document.body.style.overflow = "";
     };
-  }, []);
+  }, [shouldPlay]);
 
   useEffect(() => {
-    if (phase !== "in") return;
+    if (!shouldPlay || phase !== "in") return;
     const navT = setTimeout(() => { if (root) root.dataset.intro = "nav"; }, NAV_AT * 1000);
     const openT = setTimeout(() => {
       const target = document.querySelector("[data-brand-logo]");
@@ -190,19 +212,19 @@ export default function CurtainIntro() {
       setTimeout(finish, (PANEL_DELAY + PANEL_DUR + 0.1) * 1000);
     }, TRAVEL_AT * 1000);
     return () => { clearTimeout(navT); clearTimeout(openT); };
-  }, [phase]);
+  }, [shouldPlay, phase]);
 
   // Keyboard shortcut to skip intro if needed (ESC)
   useEffect(() => {
-    if (phase === "done") return;
+    if (!shouldPlay || phase === "done") return;
     const handleKeyDown = (e) => {
       if (e.key === "Escape") finish();
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [phase]);
+  }, [shouldPlay, phase]);
 
-  if (phase === "done" || typeof document === "undefined") return null;
+  if (!shouldPlay || phase === "done" || typeof document === "undefined") return null;
   const open = phase === "open";
   const slide = { duration: PANEL_DUR, ease: "linear", delay: PANEL_DELAY };
 
