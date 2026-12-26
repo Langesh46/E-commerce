@@ -22,7 +22,7 @@ def upload_product_image(
     db: Session = Depends(get_db),
     current_admin: User = Depends(require_admin),
 ):
-    image_url = image_service.upload_image(file, folder=f"elaanji/products/{product_id}")
+    image_url = image_service.upload_image(file, folder=f"anyday/products/{product_id}")
     return admin_product_service.add_product_image(
         db, current_admin, product_id, image_url, color, is_hover_image, variant_id
     )
@@ -33,7 +33,7 @@ def upload_category_image(
     file: UploadFile = File(...),
     current_admin: User = Depends(require_admin),
 ):
-    image_url = image_service.upload_image(file, folder="elaanji/categories")
+    image_url = image_service.upload_image(file, folder="anyday/categories")
     return {"image_url": image_url}
 
 
@@ -42,5 +42,5 @@ def upload_banner_image(
     file: UploadFile = File(...),
     current_admin: User = Depends(require_admin),
 ):
-    image_url = image_service.upload_image(file, folder="elaanji/banners")
+    image_url = image_service.upload_image(file, folder="anyday/banners")
     return {"image_url": image_url}

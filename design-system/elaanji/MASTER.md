@@ -6,7 +6,7 @@
 
 ---
 
-**Project:** Elaanji
+**Project:** Any day
 **Generated:** 2026-08-17 13:38:02
 **Category:** E-commerce Luxury
 

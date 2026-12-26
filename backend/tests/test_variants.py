@@ -25,11 +25,11 @@ def db_session():
 
 @pytest.fixture
 def admin_user(db_session):
-    admin = db_session.query(User).filter(User.email == "test_admin_var@elaanji.com").first()
+    admin = db_session.query(User).filter(User.email == "test_admin_var@anyday.in").first()
     if not admin:
         admin = User(
             name="Test Admin",
-            email="test_admin_var@elaanji.com",
+            email="test_admin_var@anyday.in",
             hashed_password=hash_password("AdminPass123!"),
             role=UserRole.admin,
             is_active=True,
@@ -42,11 +42,11 @@ def admin_user(db_session):
 
 @pytest.fixture
 def customer_user(db_session):
-    user = db_session.query(User).filter(User.email == "test_customer_var@elaanji.com").first()
+    user = db_session.query(User).filter(User.email == "test_customer_var@anyday.in").first()
     if not user:
         user = User(
             name="Test Customer",
-            email="test_customer_var@elaanji.com",
+            email="test_customer_var@anyday.in",
             hashed_password=hash_password("CustomerPass123!"),
             role=UserRole.customer,
             is_active=True,

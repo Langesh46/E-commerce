@@ -1,6 +1,6 @@
-# Elaanji E-Commerce — Comprehensive Error Code Documentation
+# Any day E-Commerce — Comprehensive Error Code Documentation
 
-This document provides a complete reference for all HTTP status codes, application error codes, meanings, root causes, and recommended resolutions across the Elaanji platform (Backend API, Database, Payment Gateway, and Frontend/Client integrations).
+This document provides a complete reference for all HTTP status codes, application error codes, meanings, root causes, and recommended resolutions across the Any day platform (Backend API, Database, Payment Gateway, and Frontend/Client integrations).
 
 ---
 
@@ -33,7 +33,7 @@ All backend API error responses conform to a unified JSON structure managed by `
 
 ## 2. HTTP Status Code Taxonomy
 
-| HTTP Status | Category | Meaning | Elaanji Usage |
+| HTTP Status | Category | Meaning | Any day Usage |
 | :--- | :--- | :--- | :--- |
 | **`200 OK`** | Success | Request succeeded | Standard reads and successful operations |
 | **`201 Created`** | Success | Resource created | Registrations, address creation, orders placed |

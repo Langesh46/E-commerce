@@ -43,9 +43,9 @@ def setup_logging(log_level: str = "INFO") -> logging.Logger:
     logging.getLogger("uvicorn.access").handlers = [handler]
     logging.getLogger("uvicorn.error").handlers = [handler]
 
-    app_logger = logging.getLogger("elaanji")
+    app_logger = logging.getLogger("Any day")
     app_logger.info("Structured contextual logging initialized successfully.")
     return app_logger
 
 
-logger = logging.getLogger("elaanji")
+logger = logging.getLogger("Any day")

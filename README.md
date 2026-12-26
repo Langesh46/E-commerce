@@ -1,8 +1,8 @@
-# Elaanji — Haute Couture & Luxury Handloom E-Commerce Platform
+# Any day — Haute Couture & Luxury Handloom E-Commerce Platform
 
 <div align="center">
 
-![Elaanji Banner](https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80)
+![Any day Banner](https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=80)
 
 **An opulent digital flagship for timeless Indian craftsmanship and luxury handloom sarees.**
 
@@ -16,7 +16,7 @@
 
 ## ✦ Executive Overview
 
-**Elaanji** is an enterprise-grade, omnichannel luxury e-commerce ecosystem meticulously engineered for modern connoisseurs of Indian ethnic couture. Blending centuries of artisanal heritage—including authentic *Kanjeevaram*, *Banarasi*, *Chanderi*, *Tussar*, and *Organza* weaves—with cutting-edge web architecture, Elaanji delivers a boutique shopping experience that rivals elite physical ateliers.
+**Any day** is an enterprise-grade, omnichannel luxury e-commerce ecosystem meticulously engineered for modern connoisseurs of Indian ethnic couture. Blending centuries of artisanal heritage—including authentic *Kanjeevaram*, *Banarasi*, *Chanderi*, *Tussar*, and *Organza* weaves—with cutting-edge web architecture, Any day delivers a boutique shopping experience that rivals elite physical ateliers.
 
 Crafted by **Epocx Innovations**, this platform elevates traditional textile commerce into an immersive, intelligent digital journey.
 
@@ -48,7 +48,7 @@ Crafted by **Epocx Innovations**, this platform elevates traditional textile com
 
 ## ✦ Technology Architecture
 
-The Elaanji platform is built on modern, cloud-native principles designed for extreme responsiveness, fault tolerance, and security:
+The Any day platform is built on modern, cloud-native principles designed for extreme responsiveness, fault tolerance, and security:
 
 ```mermaid
 graph TD
@@ -74,7 +74,7 @@ graph TD
 
 ## ✦ Security & Compliance
 
-Elaanji adheres to rigorous security and data protection standards:
+Any day adheres to rigorous security and data protection standards:
 - **Role-Based Access Control (RBAC)**: Strict segregation between customer, staff, and administrative privileges.
 - **Data Encryption**: All data in transit is protected via TLS 1.3 encryption.
 - **Safe State Management**: Sanitized input validation and parameterized database interactions preventing injection and XSS vectors.
@@ -87,7 +87,7 @@ Elaanji adheres to rigorous security and data protection standards:
 > [!IMPORTANT]
 > **Proprietary Software Notice**
 > 
-> This codebase, including all design assets, component architectures, algorithms, and business logic, is the exclusive proprietary property of **Epocx Innovations** and **Elaanji**.
+> This codebase, including all design assets, component architectures, algorithms, and business logic, is the exclusive proprietary property of **Epocx Innovations** and **Any day**.
 > 
 > Unauthorized copying, cloning, reverse engineering, redistribution, or deployment of any portion of this system without explicit written authorization is strictly prohibited.
 
@@ -95,6 +95,6 @@ Elaanji adheres to rigorous security and data protection standards:
 
 <div align="center">
 
-&copy; 2026 **Elaanji** & **Epocx Innovations**. All Rights Reserved.
+&copy; 2026 **Any day** & **Epocx Innovations**. All Rights Reserved.
 
 </div>

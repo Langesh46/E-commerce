@@ -35,7 +35,7 @@ def _ensure_configured():
         _configured = True
 
 
-def upload_image(file: UploadFile, folder: str = "elaanji/products") -> str:
+def upload_image(file: UploadFile, folder: str = "anyday/products") -> str:
     _ensure_configured()
     try:
         result = cloudinary.uploader.upload(file.file, folder=folder, resource_type="image")

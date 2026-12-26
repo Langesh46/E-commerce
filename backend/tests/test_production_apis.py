@@ -1,5 +1,5 @@
 """
-Production API Verification Test Suite for Elaanji.
+Production API Verification Test Suite for Any day.
 Tests health probes, security headers, RBAC, pagination, transactional checkout, and payment idempotency.
 """
 import uuid

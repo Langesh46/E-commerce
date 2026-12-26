@@ -26,7 +26,7 @@ export default function FabricFlowIntro({ onComplete }) {
   const [skip, setSkip] = useState(false);
 
   useEffect(() => {
-    const alreadySeen = sessionStorage.getItem("elaanji:introSeen") === "1";
+    const alreadySeen = sessionStorage.getItem("anyday:introSeen") === "1";
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
@@ -39,7 +39,7 @@ export default function FabricFlowIntro({ onComplete }) {
   }, []);
 
   function finish() {
-    sessionStorage.setItem("elaanji:introSeen", "1");
+    sessionStorage.setItem("anyday:introSeen", "1");
     setFading(true);
     // match the CSS transition duration below (700ms)
     window.setTimeout(() => onComplete?.(), 700);

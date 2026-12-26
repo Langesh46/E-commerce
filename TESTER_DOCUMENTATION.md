@@ -1,8 +1,8 @@
-# Tester Documentation for Elaanji E-Commerce Project
+# Tester Documentation for Any day E-Commerce Project
 
 ## 1. Project Overview
 
-This is a full-stack e-commerce application for a garments store (Elaanji). The project consists of:
+This is a full-stack e-commerce application for a garments store (Any day). The project consists of:
 
 - **Backend**: FastAPI-based REST API with PostgreSQL database, using SQLAlchemy ORM and Alembic for migrations.
 - **Frontend**: React 18 application built with Vite, styled with Tailwind CSS.

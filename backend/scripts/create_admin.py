@@ -1,7 +1,7 @@
 """
 CLI script to create or promote an admin user.
 Run from backend directory:
-  python scripts/create_admin.py admin@elaanji.com MySecretPassword123 "Admin Name"
+  python scripts/create_admin.py admin@anyday.in MySecretPassword123 "Admin Name"
 """
 import os
 import sys

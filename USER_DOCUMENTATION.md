@@ -1,7 +1,7 @@
-# Elaanji User Documentation
+# Any day User Documentation
 
 ## Introduction
-Welcome to Elaanji, a premium e-commerce platform for garments and sarees. This documentation provides a comprehensive guide on how to navigate and use the features available for both customers and store administrators.
+Welcome to Any day, a premium e-commerce platform for garments and sarees. This documentation provides a comprehensive guide on how to navigate and use the features available for both customers and store administrators.
 
 ---
 
@@ -54,7 +54,7 @@ Administrators can access the backend dashboard by logging in with their designa
 ---
 
 ## 3. Upcoming Features (Roadmap)
-We are constantly enhancing the Elaanji platform. Keep an eye out for these advanced features currently in development:
+We are constantly enhancing the Any day platform. Keep an eye out for these advanced features currently in development:
 - **Curated Collections & Daily Drops**: Exclusive curated festival edits and timed product releases.
 - **Pre-orders**: Ability to pre-book highly anticipated out-of-stock items.
 - **Self-serve Returns Portal**: Initiate and track returns seamlessly directly from your customer profile.

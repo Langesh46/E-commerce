@@ -69,7 +69,7 @@ export function LoginPage() {
 
   return (
     <div className="min-h-screen w-full bg-ink-deep text-paper relative overflow-hidden flex items-center justify-center py-12 px-4 sm:px-6">
-      {/* Background Gradient Effect - Luxury Elaanji Warm Gold & Oxblood Atmosphere */}
+      {/* Background Gradient Effect - Luxury Any day Warm Gold & Oxblood Atmosphere */}
       <div className="absolute inset-0 bg-gradient-to-b from-oxblood/35 via-ink/90 to-ink-deep" />
 
       {/* Subtle Noise Texture Overlay */}

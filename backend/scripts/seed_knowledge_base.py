@@ -1,5 +1,5 @@
 """
-Seeds the knowledge_chunks table with Elaanji's shipping policy, return
+Seeds the knowledge_chunks table with Any day's shipping policy, return
 policy, size guide, fabric care instructions, and FAQ content.
 
 All content below is clearly marked as PLACEHOLDER — replace with real
@@ -24,7 +24,7 @@ from sqlalchemy import text
 KNOWLEDGE_ENTRIES = [
     {
         "source": "shipping_policy",
-        "content": """Shipping Policy — Elaanji Sarees [PLACEHOLDER]
+        "content": """Shipping Policy — Any day Menswear [PLACEHOLDER]
 
 We ship across India via trusted courier partners.
 
@@ -49,7 +49,7 @@ IMPORTANT NOTES:
     },
     {
         "source": "return_policy",
-        "content": """Return & Refund Policy — Elaanji Sarees [PLACEHOLDER]
+        "content": """Return & Refund Policy — Any day Menswear [PLACEHOLDER]
 
 ELIGIBILITY:
 - Returns accepted within 7 days of delivery
@@ -79,7 +79,7 @@ CANCELLATION:
     },
     {
         "source": "size_guide",
-        "content": """Size Guide — Elaanji Sarees [PLACEHOLDER]
+        "content": """Size Guide — Any day Menswear [PLACEHOLDER]
 
 SAREE DIMENSIONS:
 - Standard saree length: 5.5 meters (including pallu)
@@ -102,7 +102,7 @@ TIPS:
     },
     {
         "source": "fabric_care",
-        "content": """Fabric Care Guide — Elaanji Sarees [PLACEHOLDER]
+        "content": """Fabric Care Guide — Any day Menswear [PLACEHOLDER]
 
 SILK SAREES (Kanjivaram, Banarasi, Mysore Silk, Kanchipuram):
 - Dry clean only for the first wash
@@ -135,7 +135,7 @@ GENERAL TIPS:
     },
     {
         "source": "fabric_care",
-        "content": """Zari & Embroidery Care — Elaanji Sarees [PLACEHOLDER]
+        "content": """Zari & Embroidery Care — Any day Menswear [PLACEHOLDER]
 
 ZARI WORK SAREES:
 - Always dry clean
@@ -152,13 +152,13 @@ EMBROIDERED & STONE WORK SAREES:
     },
     {
         "source": "faq",
-        "content": """Frequently Asked Questions — Elaanji Sarees [PLACEHOLDER]
+        "content": """Frequently Asked Questions — Any day Menswear [PLACEHOLDER]
 
 Q: How do I track my order?
 A: Once shipped, you'll receive tracking details via email/SMS. You can also check your order status on the Orders page in your account.
 
 Q: Can I change my delivery address after placing an order?
-A: Address changes are possible only if the order hasn't been packed yet. Contact support@elaanji.com immediately.
+A: Address changes are possible only if the order hasn't been packed yet. Contact support@anyday.in immediately.
 
 Q: Do you offer gift wrapping?
 A: Yes! Premium gift wrapping is available for ₹99. Select the option during checkout.
@@ -173,11 +173,11 @@ Q: What payment methods do you accept?
 A: We accept UPI, credit/debit cards, net banking, popular wallets, and Cash on Delivery (COD).
 
 Q: How do I contact customer support?
-A: Email: support@elaanji.com. You can also use the chat widget on our website.""",
+A: Email: support@anyday.in. You can also use the chat widget on our website.""",
     },
     {
         "source": "faq",
-        "content": """Product & Shopping FAQ — Elaanji Sarees [PLACEHOLDER]
+        "content": """Product & Shopping FAQ — Any day Menswear [PLACEHOLDER]
 
 Q: What is the difference between Kanjivaram and Kanchipuram silk?
 A: They are the same! Kanjivaram is the anglicized name of Kanchipuram, a city in Tamil Nadu famous for its handwoven silk sarees.
@@ -195,7 +195,7 @@ Q: What is the weight of a typical Kanjivaram saree?
 A: Authentic Kanjivaram sarees typically weigh between 500g to 800g depending on the zari work. Heavier sarees generally indicate more zari content.
 
 Q: Do you offer bulk or wholesale pricing?
-A: Yes, for orders of 10+ sarees, please contact sales@elaanji.com for wholesale pricing.""",
+A: Yes, for orders of 10+ sarees, please contact sales@anyday.in for wholesale pricing.""",
     },
 ]
 

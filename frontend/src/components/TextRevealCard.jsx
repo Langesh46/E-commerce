@@ -169,7 +169,7 @@ export function TextRevealCard({
       {children}
 
       <div className="h-28 sm:h-36 relative flex items-center justify-center overflow-hidden">
-        {/* Revealed Text Layer ("ELAANJI") */}
+        {/* Revealed Text Layer ("ANY DAY") */}
         <motion.div
           style={{ width: '100%' }}
           animate={{

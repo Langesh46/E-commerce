@@ -82,7 +82,7 @@ register_exception_handlers(app)
 
 @app.on_event("startup")
 def on_startup():
-    logger.info("Starting Elaanji API in %s mode...", settings.environment)
+    logger.info("Starting Any day API in %s mode...", settings.environment)
     try:
         from scripts.run_migrations import sync_schema_columns, auto_seed_catalog_if_empty
         sync_schema_columns()
@@ -167,7 +167,7 @@ def liveness_check():
     """Liveness probe to confirm API server process is alive."""
     return {
         "status": "healthy",
-        "service": "elaanji-backend",
+        "service": "anyday-backend",
         "version": settings.app_version,
         "environment": settings.environment,
     }

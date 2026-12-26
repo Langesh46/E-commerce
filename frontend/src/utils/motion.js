@@ -1,4 +1,4 @@
-// Lightweight, high-performance motion system presets for Elaanji
+// Lightweight, high-performance motion system presets for Any day
 
 export const luxuryEase = [0.16, 1, 0.3, 1]
 export const editorialEase = [0.22, 1, 0.36, 1]

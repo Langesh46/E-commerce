@@ -1,12 +1,12 @@
-# Elaanji — Feature Gap Report & Advanced Upgrade Plan
+# Any day — Feature Gap Report & Advanced Upgrade Plan
 
 > **Date:** 2026-08-26
 > **Benchmark:** [Prashanti Sarees](https://www.prashantisarees.com/) and comparable premium saree e-commerce stores
-> **Purpose:** Identify features missing in Elaanji and define an advanced, more attractive implementation plan.
+> **Purpose:** Identify features missing in Any day and define an advanced, more attractive implementation plan.
 
 ---
 
-## 1. What Elaanji Already Has ✅
+## 1. What Any day Already Has ✅
 
 | Area | Status |
 |---|---|
@@ -42,7 +42,7 @@
 
 ### 🔴 Tier 1 — Revenue-Critical (build first)
 
-| # | Feature | Benchmark | Elaanji Advanced Version |
+| # | Feature | Benchmark | Any day Advanced Version |
 |---|---|---|---|
 | 1 | **Curated Collections / Edits** | Festival edits, numbered editions | `collections` module: admin-curated product groups with hero image, story, curator, schedule. Auto "340+ Designs" count badge. Seasonal auto-publish/expiry |
 | 2 | **Daily Drops / New Arrivals** | "Today's New Arrivals" with time slots | `drop_at` timestamp on products → homepage "Dropping at 5:00 PM" live countdown, "Just Dropped" section, notify-me on upcoming drops |
@@ -52,7 +52,7 @@
 
 ### 🟠 Tier 2 — Conversion & Engagement
 
-| # | Feature | Elaanji Advanced Version |
+| # | Feature | Any day Advanced Version |
 |---|---|---|
 | 6 | **Shop-by-fabric/occasion tiles** | "What are you shopping for today?" — visual mega-menu + homepage tiles (Kanchipuram, Banarasi, Cotton, Bridal, Office-wear) driven by category attributes |
 | 7 | **Sub-brand / Curator pages** | "Brindha's Wardrobe"-style influencer/celebrity closets — collection + curator profile + story |
@@ -64,7 +64,7 @@
 
 ### 🟡 Tier 3 — Delight & Retention
 
-| # | Feature | Elaanji Advanced Version |
+| # | Feature | Any day Advanced Version |
 |---|---|---|
 | 13 | **Loyalty / rewards program** | Points per ₹ spent, referral bonuses, tier badges (Silver/Gold/Bridal Club) |
 | 14 | **Live commerce / video shopping** | Scheduled live sessions, book-a-video-call with stylist |
@@ -89,7 +89,7 @@ E --> F[Loyalty + Alerts]
 ```
 
 **Recommended Sprint 1:** Collections module + Daily Drops + Pre-orders.
-These three share data-model patterns (product grouping + scheduling) and deliver the biggest homepage transformation — making Elaanji look like a premium, daily-fresh saree destination rather than a static catalog.
+These three share data-model patterns (product grouping + scheduling) and deliver the biggest homepage transformation — making Any day look like a premium, daily-fresh saree destination rather than a static catalog.
 
 ---
 

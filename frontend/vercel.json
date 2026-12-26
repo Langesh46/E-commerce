@@ -8,15 +8,15 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://elaanji-ecommerce.onrender.com/api/$1"
+      "destination": "https://anyday-ecommerce.onrender.com/api/$1"
     },
     {
       "source": "/sitemap.xml",
-      "destination": "https://elaanji-ecommerce.onrender.com/sitemap.xml"
+      "destination": "https://anyday-ecommerce.onrender.com/sitemap.xml"
     },
     {
       "source": "/robots.txt",
-      "destination": "https://elaanji-ecommerce.onrender.com/robots.txt"
+      "destination": "https://anyday-ecommerce.onrender.com/robots.txt"
     },
     {
       "source": "/(.*)",

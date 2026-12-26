@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 
 /**
- * Reusable luxury breadcrumb navigation using custom SVG icons & Elaanji design tokens.
+ * Reusable luxury breadcrumb navigation using custom SVG icons & Any day design tokens.
  * @param {Array<{ label: string, href?: string }>} items - Array of breadcrumb items.
  * @param {string} [className] - Optional container class extensions.
  */
