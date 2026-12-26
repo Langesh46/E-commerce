@@ -1,7 +1,7 @@
 # Any day User Documentation
 
 ## Introduction
-Welcome to Any day, a premium e-commerce platform for garments and sarees. This documentation provides a comprehensive guide on how to navigate and use the features available for both customers and store administrators.
+Welcome to Any day, a premium e-commerce platform for modern men's fashion. This documentation provides a comprehensive guide on how to navigate and use the features available for both customers and store administrators.
 
 ---
 
@@ -9,10 +9,10 @@ Welcome to Any day, a premium e-commerce platform for garments and sarees. This 
 
 ### 1.1 Getting Started
 - **Registration & Login**: Create an account using your email address and a secure password. If you forget your password, use the "Forgot Password" link to securely reset it.
-- **Navigation**: Browse through various categories such as Kanjivaram, Banarasi, Cotton, and Designer sarees using the main navigation bar.
+- **Navigation**: Browse through men's fashion categories such as T-Shirts, Shirts, Jeans, Trousers, Hoodies & Sweatshirts, Jackets, Ethnic Wear, Shorts, Accessories, and Footwear using the main navigation bar.
 
 ### 1.2 Shopping Experience
-- **Product Catalog**: Explore our extensive collection of sarees. Use search and filtering options to find exactly what you're looking for.
+- **Product Catalog**: Explore our extensive collection of men's clothing, footwear, and accessories. Use search and filtering options to find exactly what you're looking for.
 - **Product Details**: Click on any product to view detailed descriptions, multiple high-quality images, available variants (e.g., colors), and real-time stock status.
 - **Cart & Wishlist**: 
   - Add products to your **Cart** to proceed with a purchase.
@@ -58,7 +58,7 @@ We are constantly enhancing the Any day platform. Keep an eye out for these adva
 - **Curated Collections & Daily Drops**: Exclusive curated festival edits and timed product releases.
 - **Pre-orders**: Ability to pre-book highly anticipated out-of-stock items.
 - **Self-serve Returns Portal**: Initiate and track returns seamlessly directly from your customer profile.
-- **Saree Services Add-ons**: Request additional services like Fall/Pico and custom blouse stitching directly at checkout.
+- **Custom Tailoring & Hemming**: Request sleeve, trouser length, or fit alterations directly at checkout.
 - **WhatsApp Commerce**: Order directly via WhatsApp and receive real-time order updates.
 - **Loyalty Program**: Earn points on purchases and unlock exclusive tier rewards.
 

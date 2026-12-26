@@ -4,7 +4,7 @@
 
 This is a full-stack e-commerce application for a garments store (Any day). The project consists of:
 
-- **Backend**: FastAPI-based REST API with PostgreSQL database, using SQLAlchemy ORM and Alembic for migrations.
+- **Backend**: FastAPI-based REST API with MySQL 8.0 database, using SQLAlchemy ORM and Alembic for migrations.
 - **Frontend**: React 18 application built with Vite, styled with Tailwind CSS.
 
 The application includes customer-facing storefront and an admin panel for managing products, orders, inventory, etc.
@@ -77,7 +77,7 @@ Relationships are defined via foreign keys (e.g., orders → users, order_items 
 
 - Python 3.11+ (as specified in `backend/PYTHON_VERSION`)
 - Node.js 18+ (for frontend)
-- PostgreSQL database
+- MySQL 8.0 database
 - Redis (for rate limiting, if used)
 
 ### Backend Setup
@@ -177,7 +177,7 @@ Check `frontend/package.json` for test scripts (e.g., `npm test`).
 
 - Use the seed script (`scripts/seed_catalog.py`) to populate initial catalog data.
 - Create test users via the registration endpoint or directly in the database for specific roles (customer, admin).
-- Use realistic product data (garments, sarees, etc.) for testing search and filtering.
+- Use realistic product data (men's shirts, t-shirts, jeans, jackets, etc.) for testing search and filtering.
 
 ## 7. Frontend Testing Notes
 

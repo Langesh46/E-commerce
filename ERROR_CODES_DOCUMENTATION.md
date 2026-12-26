@@ -132,7 +132,7 @@ All backend API error responses conform to a unified JSON structure managed by `
 | Status | Message / Detail | Cause | Recommended Client Action |
 | :---: | :--- | :--- | :--- |
 | **404** | `Product not found` | Invalid product slug or ID. | Show 404 "Product Not Found" screen. |
-| **404** | `Variant not found` | Saree color/size combination absent. | Disable unavailable color swatch in UI. |
+| **404** | `Variant not found` | Color/size combination absent. | Disable unavailable color or size option in UI. |
 | **409** | `A product with this slug already exists` | Admin tried creating duplicate URL slug. | Suggest auto-generating slug with a unique suffix. |
 | **409** | `A product with this SKU already exists` | Duplicate barcode / SKU entered. | Highlight SKU input field as duplicate. |
 | **400** | `Stock cannot go below zero` | Admin set inventory adjustment to negative. | Enforce minimum value `0` in input field. |
@@ -209,7 +209,7 @@ sequenceDiagram
 1. **User sees "Network Error" or `ERR_CONNECTION_REFUSED`**:
    * Backend server is not running. Ensure FastAPI is running via `uvicorn app.main:app --reload --port 8000`.
 2. **User sees "409 Conflict" during checkout**:
-   * Another customer placed an order for the last remaining saree variant. Check inventory in `/admin/inventory`.
+   * Another customer placed an order for the last remaining product variant. Check inventory in `/admin/inventory`.
 3. **User sees "422 Validation Error" in form submissions**:
    * Inspect Network tab request payload against the schema in `backend/app/schemas/`. Check for missing required keys or string format mismatches (e.g., 10-digit phone number, PIN code format).
 4. **User sees "Payment verification failed"**:
