@@ -94,10 +94,6 @@ def on_startup():
 cors_origins = [origin.strip() for origin in settings.frontend_origin.split(",") if origin.strip()]
 if getattr(settings, "frontend_url", "") and settings.frontend_url not in cors_origins:
     cors_origins.append(settings.frontend_url.rstrip("/"))
-if "https://elaanji.epocxinnovations.in" not in cors_origins:
-    cors_origins.append("https://elaanji.epocxinnovations.in")
-if "https://elaanji-website.vercel.app" not in cors_origins:
-    cors_origins.append("https://elaanji-website.vercel.app")
 if "http://localhost:5173" not in cors_origins:
     cors_origins.append("http://localhost:5173")
 
@@ -105,7 +101,7 @@ if "http://localhost:5173" not in cors_origins:
 app.add_middleware(
     CORSMiddleware,
     allow_origins=cors_origins,
-    allow_origin_regex=r"https://.*(epocxinnovations\.in|vercel\.app)",
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

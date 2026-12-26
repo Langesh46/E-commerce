@@ -16,12 +16,12 @@ import {
 import { useAdminCategories } from '../../hooks/admin/useAdminCategories'
 
 const PRESET_IMAGES = [
-  { name: 'Kanjivaram Silk', url: '/images/categories/kanjivaram.jpg' },
-  { name: 'Banarasi Brocade', url: '/images/categories/banarasi.jpg' },
-  { name: 'Handloom Cotton', url: '/images/categories/cotton.jpg' },
-  { name: 'Designer Georgette', url: '/images/categories/designer.jpg' },
-  { name: 'Pure Silk', url: '/images/categories/puresilk.jpg' },
-  { name: 'Organza & Chanderi', url: '/images/categories/organza.jpg' },
+  { name: 'T-Shirts', url: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Shirts', url: 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Jeans', url: 'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Trousers', url: 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Jackets', url: 'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80' },
+  { name: 'Footwear', url: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80' },
 ]
 
 function slugify(text) {
@@ -33,14 +33,14 @@ function slugify(text) {
 }
 
 function getFallbackImage(slug) {
-  if (!slug) return '/images/categories/puresilk.jpg'
+  if (!slug) return 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
   const lower = slug.toLowerCase()
-  if (lower.includes('kanjivaram')) return '/images/categories/kanjivaram.jpg'
-  if (lower.includes('banarasi')) return '/images/categories/banarasi.jpg'
-  if (lower.includes('cotton')) return '/images/categories/cotton.jpg'
-  if (lower.includes('designer')) return '/images/categories/designer.jpg'
-  if (lower.includes('organza') || lower.includes('chanderi')) return '/images/categories/organza.jpg'
-  return '/images/categories/puresilk.jpg'
+  if (lower.includes('t-shirt')) return 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80'
+  if (lower.includes('shirt')) return 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80'
+  if (lower.includes('jean')) return 'https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80'
+  if (lower.includes('trouser')) return 'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80'
+  if (lower.includes('jacket')) return 'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80'
+  return 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80'
 }
 
 export function AdminCategoriesPage() {
@@ -301,7 +301,7 @@ export function AdminCategoriesPage() {
               </label>
               <input
                 required
-                placeholder="e.g. Pure Silk Sarees"
+                placeholder="e.g. Tailored Shirts"
                 value={newName}
                 onChange={(e) => {
                   setNewName(e.target.value)

@@ -238,13 +238,13 @@ export function AdminBannersPage() {
       id: 'promo',
       label: 'Promotion Offer Slideshow (Mid Section)',
       ratio: '32:9 widescreen banner with dark gradient & text overlay',
-      description: 'Highlight handloom collections, festival discounts, and special offers.',
+      description: 'Highlight seasonal collections, capsule drops, and special offers.',
     },
     {
       id: 'sale',
       label: 'Sale Offer Slideshow (Lower Section)',
       ratio: 'Seasonal offers & flash sale promotions',
-      description: 'Targeted seasonal saree sale banners.',
+      description: 'Targeted seasonal menswear sale banners.',
     },
   ]
 
@@ -419,7 +419,7 @@ export function AdminBannersPage() {
               CTA Link URL (Optional)
             </label>
             <input
-              placeholder="e.g. /shop?saree_type=kanjivaram"
+              placeholder="e.g. /shop?category=jackets"
               value={form.cta_url}
               onChange={(e) => setForm({ ...form, cta_url: e.target.value })}
               className="input text-sm"
@@ -670,7 +670,7 @@ export function AdminBannersPage() {
                   type="text"
                   value={editForm.heading}
                   onChange={(e) => setEditForm({ ...editForm, heading: e.target.value })}
-                  placeholder="e.g. Grace in Every Drape"
+                  placeholder="e.g. Define Your Style"
                   className="input text-xs"
                 />
               </div>

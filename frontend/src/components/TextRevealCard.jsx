@@ -43,7 +43,7 @@ const Stars = () => {
 export const MemoizedStars = memo(Stars)
 
 export function TextRevealCard({
-  text = 'The House of Saree',
+  text = 'Modern Men\'s Fashion',
   revealText = 'ANY DAY',
   children,
   className = '',
