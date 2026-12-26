@@ -126,7 +126,7 @@ export function CustomerSidebar() {
 
               {/* Main Nav Content */}
               <Sidebar001Content>
-                {/* Saree Categories Section */}
+                {/* Men's Categories Section */}
                 <Sidebar001Section label="Collections">
                   <Sidebar001Item
                     to="/shop"

@@ -198,7 +198,7 @@ export function TextRevealCard({
           className="h-full w-[3px] bg-gradient-to-b from-transparent via-gold-soft to-transparent absolute z-50 pointer-events-none shadow-gold-glow-lg will-change-transform"
         />
 
-        {/* Base Layer ("The House of Saree") */}
+        {/* Base Layer ("Modern Men's Fashion") */}
         <div className="relative w-full h-full flex items-center justify-center overflow-hidden">
           <p className="font-display text-3xl sm:text-5xl md:text-6xl font-bold leading-tight py-4 text-center text-ink">
             {text}

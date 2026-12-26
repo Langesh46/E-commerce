@@ -317,7 +317,7 @@ export function VariantBuilder({
                   {blouseStitched && (
                     <div>
                       <label className="block text-[11px] uppercase tracking-wider font-semibold text-stone mb-1">
-                        Blouse Size
+                        Size
                       </label>
                       <input
                         placeholder="e.g. 36, 38, M, L"

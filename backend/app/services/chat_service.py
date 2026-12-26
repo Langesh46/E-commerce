@@ -47,11 +47,11 @@ def chat(
     
     # Simple Rule-Based Matching
     if "return policy" in lower_msg:
-        response_text = "We offer a 7-day return window for all unused sarees with original tags attached. Custom-stitched blouses cannot be returned. Refunds are processed to the original payment method within 5-7 business days."
+        response_text = "We offer a 14-day return and exchange window for all unused items with original tags attached. Refunds are processed to the original payment method within 5-7 business days."
     elif "shipping" in lower_msg:
         response_text = "Standard shipping is free on orders above ₹5000 (takes 5-7 days). Express shipping is available for ₹149 (takes 2-3 days). You'll receive a tracking link via email once shipped."
     elif "care for silk" in lower_msg or "care" in lower_msg:
-        response_text = "For Kanjivaram and Banarasi silks, we strictly recommend dry cleaning only. Never wash silk sarees at home. Store them wrapped in a clean, soft cotton cloth (avoid plastic covers) and unfold them every few months to prevent zari breakage."
+        response_text = "For Supima cotton and linen shirts, machine wash cold on a gentle cycle and dry in shade. For suede jackets and tailored trousers, we recommend dry cleaning only."
     elif "where is my order" in lower_msg or "order status" in lower_msg:
         orders = order_service.list_orders(db, user)
         if not orders:

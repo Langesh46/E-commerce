@@ -28,7 +28,7 @@
 3. **"Shop by Category"** — visual category tiles (T-Shirts, Shirts, Jeans, Trousers, Jackets, Footwear…)
 4. **Curated "stores within a store"** — Heritage Looms, Vadhanam (Banaras), LILA (luxury), Silk Cottons
 5. **Exclusive curations/edits** — festival edits (Niraa – Deepavali 2025), numbered editions (Swara Edition 1/2/3)
-6. **Bridal collections with design counts** — "Bridal Tales — 340+ DESIGNS"
+6. **Seasonal capsules with design counts** — "Autumn/Winter Edit — 340+ STYLES"
 7. **Celebrity/influencer wardrobe** — "Brindha's Wardrobe"
 8. **Pre-order badges** on select products
 9. **Physical store locator** — 6 stores with Google ratings, directions, call buttons
@@ -66,7 +66,7 @@
 
 | # | Feature | Any day Advanced Version |
 |---|---|---|
-| 13 | **Loyalty / rewards program** | Points per ₹ spent, referral bonuses, tier badges (Silver/Gold/Bridal Club) |
+| 13 | **Loyalty / rewards program** | Points per ₹ spent, referral bonuses, tier badges (Silver/Gold/Black Club) |
 | 14 | **Live commerce / video shopping** | Scheduled live sessions, book-a-video-call with stylist |
 | 15 | **Virtual fit / AR try-on** | Photo upload → outfit fit preview (AI) |
 | 16 | **Gift cards + gift wrap** | Digital gift cards, festive gift-wrap option with message at checkout |

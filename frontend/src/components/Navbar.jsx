@@ -211,11 +211,11 @@ export function Navbar() {
                       setSearchQuery('')
                     }
                   }}
-                  placeholder="Search Kanjivaram, Banarasi, Organza, Silk..."
+                  placeholder="Search T-Shirts, Shirts, Jeans, Jackets..."
                 />
                 <div className="flex flex-wrap items-center justify-center gap-2 mt-4 text-xs text-stone">
                   <span className="uppercase tracking-widest2 text-[10px] self-center mr-1 text-stone/70">Popular:</span>
-                  {['Kanjivaram Silk', 'Bridal Red', 'Banarasi Brocade', 'Organza Designer'].map((term) => (
+                  {['Linen Shirt', 'Supima Tee', 'Selvedge Jeans', 'Suede Jacket'].map((term) => (
                     <button
                       key={term}
                       type="button"

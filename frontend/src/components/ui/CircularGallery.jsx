@@ -151,7 +151,7 @@ class Media {
       canvas.height = targetH
       const ctx = canvas.getContext('2d')
 
-      // 1. Draw base authentic saree photo
+      // 1. Draw base menswear category photo
       ctx.drawImage(img, 0, 0, targetW, targetH)
 
       // 2. Draw cinematic luxury dark gradient on the bottom
@@ -177,7 +177,7 @@ class Media {
         ctx.fillText(this.subtext.toUpperCase(), padLeft, baseBottom - Math.round(targetW * 0.105))
       }
 
-      // 5. Draw Main Category Title (e.g. "KANJIVARAM SILK")
+      // 5. Draw Main Category Title (e.g. "TAILORED SHIRTS")
       ctx.font = `bold ${Math.round(targetW * 0.065)}px "Cinzel", Georgia, serif`
       ctx.fillStyle = '#FAF7F2' // Warm paper ivory
       ctx.textBaseline = 'bottom'

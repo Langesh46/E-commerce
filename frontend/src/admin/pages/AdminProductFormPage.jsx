@@ -4,7 +4,7 @@ import { useAdminProduct, useAdminProductActions } from '../../hooks/admin/useAd
 import { useAdminCategories } from '../../hooks/admin/useAdminCategories'
 import { VariantBuilder } from '../components/VariantBuilder'
 import { ImageUploader } from '../components/ImageUploader'
-import { SAREE_TYPE_LABELS, OCCASION_LABELS } from '../../utils/format'
+import { OCCASION_LABELS } from '../../utils/format'
 
 const EMPTY_FORM = {
   name: '', slug: '', sku: '', description: '',
@@ -128,44 +128,25 @@ export function AdminProductFormPage() {
         </section>
 
         <section className="space-y-4 bg-paper border border-stone/20 rounded-lg p-4 sm:p-6 shadow-sm">
-          <h2 className="text-xs sm:text-sm tracking-widest2 uppercase text-stone font-semibold">Saree Details</h2>
+          <h2 className="text-xs sm:text-sm tracking-widest2 uppercase text-stone font-semibold">Garment Details</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-            <Field label="Saree Type">
-              <select value={form.saree_type} onChange={(e) => handleChange('saree_type', e.target.value)} className="input text-xs sm:text-sm">
-                <option value="">Select Saree Type</option>
-                {Object.entries(SAREE_TYPE_LABELS).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
-              </select>
-            </Field>
             <Field label="Occasion">
               <select value={form.occasion} onChange={(e) => handleChange('occasion', e.target.value)} className="input text-xs sm:text-sm">
                 <option value="">Select Occasion</option>
                 {Object.entries(OCCASION_LABELS).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
               </select>
             </Field>
-            <Field label="Fabric">
-              <input value={form.fabric || ''} onChange={(e) => handleChange('fabric', e.target.value)} className="input text-xs sm:text-sm" />
+            <Field label="Fabric / Material">
+              <input value={form.fabric || ''} onChange={(e) => handleChange('fabric', e.target.value)} placeholder="e.g. 100% Supima Cotton, European Linen" className="input text-xs sm:text-sm" />
             </Field>
-            <Field label="Border Type">
-              <input value={form.border_type || ''} onChange={(e) => handleChange('border_type', e.target.value)} className="input text-xs sm:text-sm" />
-            </Field>
-            <Field label="Pallu Style">
-              <input value={form.pallu_style || ''} onChange={(e) => handleChange('pallu_style', e.target.value)} className="input text-xs sm:text-sm" />
-            </Field>
-            <Field label="Work Type">
-              <input value={form.work_type || ''} onChange={(e) => handleChange('work_type', e.target.value)} className="input text-xs sm:text-sm" />
-            </Field>
-            <Field label="Saree Length (meters)">
-              <input type="number" step="0.1" value={form.saree_length_meters} onChange={(e) => handleChange('saree_length_meters', e.target.value)} className="input text-xs sm:text-sm" />
+            <Field label="Fit">
+              <input value={form.fit || ''} onChange={(e) => handleChange('fit', e.target.value)} placeholder="e.g. Relaxed Fit, Slim Fit, Tailored Fit" className="input text-xs sm:text-sm" />
             </Field>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 pt-1">
             <label className="flex items-center gap-2 text-xs sm:text-sm cursor-pointer">
-              <input type="checkbox" checked={form.blouse_piece_included} onChange={(e) => handleChange('blouse_piece_included', e.target.checked)} className="accent-oxblood" />
-              Blouse piece included
-            </label>
-            <label className="flex items-center gap-2 text-xs sm:text-sm cursor-pointer">
-              <input type="checkbox" checked={form.blouse_stitched} onChange={(e) => handleChange('blouse_stitched', e.target.checked)} className="accent-oxblood" />
-              Blouse stitched (adds size to variants)
+              <input type="checkbox" checked={form.blouse_stitched} onChange={(e) => handleChange('blouse_stitched', e.target.checked)} className="accent-ink" />
+              Enable size options (S, M, L, XL, XXL)
             </label>
           </div>
         </section>

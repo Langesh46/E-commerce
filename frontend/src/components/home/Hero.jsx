@@ -11,9 +11,9 @@ import { useEffect, useState } from "react";
  * until then the gradient alone reads intentional rather than empty.
  */
 export default function Hero({
-  eyebrow = "Sarees woven with culture",
-  headline = "Heirloom drapes for modern stories",
-  subhead = "Handpicked weaves from six regions, brought to your wardrobe.",
+  eyebrow = "Modern Men's Fashion",
+  headline = "DEFINE YOUR STYLE.",
+  subhead = "Discover the latest in modern men's fashion.",
   ctaLabel = "Explore the collection",
   ctaHref = "/collections/new-arrivals",
   backgroundImage,

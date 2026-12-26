@@ -8,7 +8,7 @@
  * Data shape per item:
  *   { label: "Red", slug: "red", image: "/assets/colours/red.jpg" }
  *
- * `image` should be a close crop of an actual saree in that colour (same
+ * `image` should be a close crop of an actual garment in that colour (same
  * treatment as your product photography) — the petal mask does the rest.
  */
 export default function ShopByColour({ colours = DEFAULT_COLOURS }) {
@@ -48,7 +48,7 @@ export default function ShopByColour({ colours = DEFAULT_COLOURS }) {
                   backgroundPosition: "center",
                 }}
                 role="img"
-                aria-label={`${c.label} sarees`}
+                aria-label={`${c.label} clothing`}
               />
               <span className="text-sm tracking-wide text-[#3d0f0f]">
                 {c.label}
