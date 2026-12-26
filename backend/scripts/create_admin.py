@@ -24,17 +24,19 @@ def main():
         sys.exit(1)
 
     email = sys.argv[1].strip()
-    password = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("postgresql") else "AdminPass123!"
-    name = sys.argv[3] if len(sys.argv) > 3 and not sys.argv[3].startswith("postgresql") else "Admin User"
+    password = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith(("mysql", "postgresql", "postgres")) else "AdminPass123!"
+    name = sys.argv[3] if len(sys.argv) > 3 and not sys.argv[3].startswith(("mysql", "postgresql", "postgres")) else "Admin User"
 
     # Support custom DB URL passed as positional arg or environment variable
     custom_db_url = os.getenv("DATABASE_URL")
     for arg in sys.argv[1:]:
-        if arg.startswith("postgresql://") or arg.startswith("postgres://"):
+        if arg.startswith(("mysql://", "mysql+pymysql://", "postgresql://", "postgres://")):
             custom_db_url = arg
 
     if custom_db_url:
-        if custom_db_url.startswith("postgres://"):
+        if custom_db_url.startswith("mysql://"):
+            custom_db_url = custom_db_url.replace("mysql://", "mysql+pymysql://", 1)
+        elif custom_db_url.startswith("postgres://"):
             custom_db_url = custom_db_url.replace("postgres://", "postgresql+psycopg2://", 1)
         elif custom_db_url.startswith("postgresql://") and not custom_db_url.startswith("postgresql+psycopg2://"):
             custom_db_url = custom_db_url.replace("postgresql://", "postgresql+psycopg2://", 1)

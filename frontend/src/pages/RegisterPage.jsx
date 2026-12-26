@@ -32,13 +32,13 @@ function BrandPanel({ title, subtitle }) {
       <div className="text-center max-w-md relative">
         <div className="mb-8">
           <div className="flex items-center justify-center gap-4 mb-6">
-            <span className="w-12 h-px bg-gradient-to-r from-transparent to-gold/60" />
+            <span className="w-12 h-px bg-gradient-to-r from-transparent to-paper/40" />
             <img
-              src="/brand/logo-badge.png"
-              alt="Elaanji Brand Logo"
-              className="w-14 h-14 rounded-full object-cover ring-2 ring-gold/40 shadow-gold-glow"
+              src="/brand/logo-mens.svg"
+              alt="Any day Logo"
+              className="w-12 h-12 rounded-xl object-cover ring-1 ring-paper/25 shadow-luxury"
             />
-            <span className="w-12 h-px bg-gradient-to-l from-transparent to-gold/60" />
+            <span className="w-12 h-px bg-gradient-to-l from-transparent to-paper/40" />
           </div>
           <h2 className="font-display text-5xl leading-tight mb-4 text-paper">{title}</h2>
           <p className="text-paper/60 text-[15px] leading-relaxed">
@@ -97,7 +97,7 @@ export function RegisterPage() {
   return (
     <div className="min-h-[calc(100vh-200px)] flex">
       <BrandPanel
-        title="Join Elaanji"
+        title="Join Any day"
         subtitle="Create your account for a personalised shopping experience: track orders, save favourites, and enjoy exclusive offers."
       />
 
@@ -105,7 +105,7 @@ export function RegisterPage() {
       <div className="flex-1 flex items-center justify-center px-4 sm:px-6 py-12 sm:py-16 bg-paper-gradient w-full overflow-hidden">
         <div className="w-full max-w-sm">
           <h1 className="font-display text-3xl sm:text-4xl mb-2">Create Account</h1>
-          <p className="text-stone text-sm mb-7 sm:mb-8">Join ELAANJI for a personalized shopping experience.</p>
+          <p className="text-stone text-sm mb-7 sm:mb-8">Join ANY DAY for a personalized shopping experience.</p>
 
           <GoogleAuthButton onSuccess={() => navigate('/account', { replace: true })} />
 

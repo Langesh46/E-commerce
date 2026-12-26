@@ -24,7 +24,7 @@ def send_chat_message(
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
-    """Send a message to the Elaanji support chatbot.
+    """Send a message to the Any day support chatbot.
 
     Rate-limited to 20 requests/minute per IP (same pattern as order
     placement). Requires a valid Bearer token. The session_id is optional

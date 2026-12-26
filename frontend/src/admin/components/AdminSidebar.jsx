@@ -85,12 +85,12 @@ export function AdminSidebar() {
         <div className="px-6 mb-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img
-              src="/brand/logo-badge.png"
-              alt="Elaanji Admin"
-              className="w-9 h-9 rounded-full object-cover ring-1 ring-gold/40 shadow-sm shrink-0"
+              src="/brand/logo-mens.svg"
+              alt="Any day Admin"
+              className="w-9 h-9 rounded-lg object-cover ring-1 ring-ink/15 shadow-sm shrink-0"
             />
             <div>
-              <span className="font-display text-xl tracking-wider text-ink block leading-none">ELAANJI</span>
+              <span className="font-display text-xl font-semibold tracking-[0.16em] text-ink block leading-none">ANY DAY</span>
               <p className="text-[10px] text-stone tracking-widest2 uppercase mt-1 font-semibold">Admin Panel</p>
             </div>
           </div>
@@ -110,13 +110,13 @@ export function AdminSidebar() {
           </button>
           <div className="flex items-center gap-2">
             <img
-              src="/brand/logo-badge.png"
-              alt="Elaanji Admin"
-              className="w-7 h-7 rounded-full object-cover ring-1 ring-gold/40 shrink-0"
+              src="/brand/logo-mens.svg"
+              alt="Any day Admin"
+              className="w-7 h-7 rounded-md object-cover ring-1 ring-ink/15 shrink-0"
             />
             <div>
-              <span className="font-display text-lg tracking-wide text-ink">ELAANJI</span>
-              <span className="text-[10px] text-gold font-mono uppercase ml-2 tracking-wider">Admin</span>
+              <span className="font-display text-lg font-semibold tracking-[0.14em] text-ink">ANY DAY</span>
+              <span className="text-[10px] text-stone font-mono uppercase ml-2 tracking-wider">Admin</span>
             </div>
           </div>
         </div>
@@ -144,12 +144,12 @@ export function AdminSidebar() {
               <div className="flex items-center justify-between px-6 mb-6">
                 <div className="flex items-center gap-3">
                   <img
-                    src="/brand/logo-badge.png"
-                    alt="Elaanji Admin"
-                    className="w-8 h-8 rounded-full object-cover ring-1 ring-gold/40 shadow-sm shrink-0"
+                    src="/brand/logo-mens.svg"
+                    alt="Any day Admin"
+                    className="w-8 h-8 rounded-lg object-cover ring-1 ring-ink/15 shadow-sm shrink-0"
                   />
                   <div>
-                    <span className="font-display text-xl tracking-wider text-ink block leading-none">ELAANJI</span>
+                    <span className="font-display text-xl font-semibold tracking-[0.16em] text-ink block leading-none">ANY DAY</span>
                     <p className="text-[10px] text-stone tracking-widest2 uppercase mt-1">Admin Panel</p>
                   </div>
                 </div>
@@ -164,7 +164,7 @@ export function AdminSidebar() {
               <SidebarLinks onNavigate={() => setIsMobileOpen(false)} />
             </div>
             <div className="px-6 pt-4 text-[11px] text-stone/60 border-t border-stone/10">
-              Elaanji Saree Atelier © 2026
+              Any day Menswear Atelier © 2026
             </div>
           </div>
         </div>

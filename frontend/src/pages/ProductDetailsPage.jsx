@@ -151,8 +151,8 @@ export function ProductDetailsPage() {
   }
 
   useDocumentMeta({
-    title: product ? `${product.name} | Elaanji` : 'Elaanji: The House of Saree',
-    description: product?.description || 'Handpicked sarees for every occasion.',
+    title: product ? `${product.name} | Any day` : 'Any day — Modern Men\'s Fashion',
+    description: product?.description || 'Modern men\'s essentials crafted for everyday confidence.',
     image: displayImage,
   })
   useProductStructuredData(product)
@@ -181,7 +181,7 @@ export function ProductDetailsPage() {
   if (!product) {
     return (
       <div className="mx-auto max-w-2xl px-4 sm:px-6 py-24 text-center">
-        <h1 className="font-display text-4xl mb-3">Saree Not Found</h1>
+        <h1 className="font-display text-4xl mb-3">Product Not Found</h1>
         <p className="text-stone text-sm mb-8">This product may no longer be available.</p>
         <Link to="/shop" className="btn-primary">Browse Collection</Link>
       </div>
@@ -202,7 +202,7 @@ export function ProductDetailsPage() {
       return
     }
     if (!matchingVariant || needsBlouseSize) {
-      setFeedback('Please select a color' + (blouseSizes.length > 0 ? ' and blouse size.' : '.'))
+      setFeedback('Please select a color' + (blouseSizes.length > 0 ? ' and size.' : '.'))
       return
     }
     if (!inStock) {
@@ -370,7 +370,7 @@ export function ProductDetailsPage() {
           {/* Blouse Size */}
           {blouseSizes.length > 0 && (
             <div className="mb-7">
-              <p className="text-xs tracking-widest2 uppercase text-stone mb-3">Blouse Size</p>
+              <p className="text-xs tracking-widest2 uppercase text-stone mb-3">Select Size</p>
               <div className="flex flex-wrap gap-2.5">
                 {blouseSizes.map((size) => (
                   <motion.button
@@ -467,21 +467,10 @@ export function ProductDetailsPage() {
           <div className="border-t border-stone/15">
             <AccordionSection title="Product Details" defaultOpen={true}>
               <div className="divide-y divide-stone/10">
+                <DetailRow label="Category" value={product.category?.name} />
                 <DetailRow label="Fabric" value={product.fabric} />
-                <DetailRow label="Border" value={product.border_type} />
-                <DetailRow label="Pallu" value={product.pallu_style} />
-                <DetailRow label="Work" value={product.work_type} />
+                <DetailRow label="Fit" value={product.fit} />
                 <DetailRow label="Occasion" value={product.occasion ? (OCCASION_LABELS[product.occasion] || product.occasion) : null} />
-                <DetailRow
-                  label="Blouse Piece"
-                  value={
-                    product.blouse_piece_included
-                      ? product.blouse_stitched
-                        ? 'Included, stitched'
-                        : 'Included, unstitched'
-                      : 'Not included'
-                  }
-                />
               </div>
             </AccordionSection>
 

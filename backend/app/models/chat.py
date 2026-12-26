@@ -7,8 +7,7 @@ Models for the customer-support chatbot feature:
 import uuid
 from typing import Optional
 
-from sqlalchemy import String, Text, ForeignKey, Index, Float
-from sqlalchemy.dialects.postgresql import UUID, JSONB, ARRAY
+from sqlalchemy import String, Text, ForeignKey, Index, JSON, Uuid as UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.database import Base
@@ -21,9 +20,9 @@ class KnowledgeChunk(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     __tablename__ = "knowledge_chunks"
 
     content: Mapped[str] = mapped_column(Text, nullable=False)
-    embedding: Mapped[list[float]] = mapped_column(ARRAY(Float), nullable=True)
+    embedding: Mapped[list[float]] = mapped_column(JSON, nullable=True)
     source: Mapped[str] = mapped_column(String(200), nullable=False)
-    meta: Mapped[Optional[dict]] = mapped_column("metadata", JSONB, nullable=True)
+    meta: Mapped[Optional[dict]] = mapped_column("metadata", JSON, nullable=True)
 
     __table_args__ = (
         Index("ix_knowledge_chunks_source", "source"),
@@ -60,7 +59,7 @@ class ChatMessage(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     )
     role: Mapped[str] = mapped_column(String(20), nullable=False)
     content: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-    tool_calls: Mapped[Optional[dict]] = mapped_column(JSONB, nullable=True)
+    tool_calls: Mapped[Optional[dict]] = mapped_column(JSON, nullable=True)
 
     session: Mapped["ChatSession"] = relationship(back_populates="messages")
 

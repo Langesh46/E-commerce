@@ -37,7 +37,7 @@ export function WishlistPage() {
         </div>
         <h1 className="font-display text-4xl mb-3">Your Wishlist is Empty</h1>
         <p className="text-stone text-sm mb-8 max-w-xs mx-auto">
-          Save sarees you love to find them here later.
+          Save items you love to find them here later.
         </p>
         <Link to="/shop" className="btn-primary">
           Shop Now

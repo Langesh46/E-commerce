@@ -7,30 +7,25 @@ export function formatINR(amount) {
   }).format(amount)
 }
 
-export const SAREE_TYPE_LABELS = {
-  kanjivaram: 'Kanjivaram',
-  banarasi: 'Banarasi',
-  tussar: 'Tussar',
-  bandhani: 'Bandhani',
-  chanderi: 'Chanderi',
-  kanchipuram_silk: 'Kanchipuram Silk',
-  mysore_silk: 'Mysore Silk',
-  linen: 'Linen',
-  organza: 'Organza',
-  georgette: 'Georgette',
-  chiffon: 'Chiffon',
-  cotton: 'Cotton',
-  tissue: 'Tissue',
-  designer: 'Designer',
-  other: 'Other',
+export const MENS_CATEGORY_LABELS = {
+  't-shirts': 'T-Shirts',
+  'shirts': 'Shirts',
+  'jeans': 'Jeans',
+  'trousers': 'Trousers',
+  'hoodies-sweatshirts': 'Hoodies & Sweatshirts',
+  'jackets': 'Jackets',
+  'ethnic-wear': 'Ethnic Wear',
+  'shorts': 'Shorts',
+  'accessories': 'Accessories',
+  'footwear': 'Footwear',
 }
 
+export const SAREE_TYPE_LABELS = MENS_CATEGORY_LABELS
+
 export const OCCASION_LABELS = {
-  wedding: 'Wedding',
-  festive: 'Festive',
-  casual: 'Casual',
-  party: 'Party',
-  office: 'Office',
-  puja: 'Puja',
-  reception: 'Reception',
+  casual: 'Casual & Everyday',
+  office: 'Formal & Office',
+  party: 'Evening & Party',
+  festive: 'Festive & Ethnic',
+  wedding: 'Wedding & Occasion',
 }

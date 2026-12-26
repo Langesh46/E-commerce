@@ -9,11 +9,14 @@ import { useCart } from '../hooks/useCart'
 import { luxuryEase, luxurySpring } from '../utils/motion'
 
 const navLinks = [
-  { label: 'Kanjivaram', to: '/shop?saree_type=kanjivaram', desc: 'Temple-woven heritage silk' },
-  { label: 'Banarasi', to: '/shop?saree_type=banarasi', desc: 'Mughal-inspired brocades' },
-  { label: 'Designer', to: '/shop?saree_type=designer', desc: 'Contemporary handloom weaves' },
-  { label: 'New Arrivals', to: '/shop?filter=new-arrivals', desc: 'Fresh from the master looms' },
-  { label: 'Sale', to: '/shop?filter=sale', desc: 'Curated promotional offers' },
+  { label: 'Home', to: '/', desc: 'Explore Any day' },
+  { label: 'New Arrivals', to: '/shop?filter=new-arrivals', desc: 'Latest seasonal drops' },
+  { label: 'Clothing', to: '/shop', desc: 'All men\'s apparel' },
+  { label: 'Shirts', to: '/shop?category=shirts', desc: 'Linen, poplin & overshirts' },
+  { label: 'T-Shirts', to: '/shop?category=t-shirts', desc: 'Heavyweight & relaxed tees' },
+  { label: 'Bottomwear', to: '/shop?category=jeans', desc: 'Selvedge denim & trousers' },
+  { label: 'Accessories', to: '/shop?category=accessories', desc: 'Watches, belts & carry' },
+  { label: 'Sale', to: '/shop?filter=sale', desc: 'Limited-time offers' },
 ]
 
 export function Navbar() {
@@ -84,7 +87,7 @@ export function Navbar() {
                 onClick={toggleSidebar}
                 aria-label="Open navigation sidebar"
                 className="-ml-1.5 p-2 text-ink/75 hover:text-oxblood hover:bg-stone/10 rounded-md transition-colors flex items-center cursor-pointer"
-                title="Browse saree catalog sidebar"
+                title="Browse men's catalog sidebar"
               >
                 <Menu size={21} strokeWidth={1.5} />
               </button>
@@ -92,31 +95,32 @@ export function Navbar() {
               {/* Logo */}
               <Link to="/" className="group flex items-center gap-2.5 sm:gap-3">
                 <img
-                  src="/brand/logo-badge.png"
-                  alt="Elaanji Brand Logo"
-                  className="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover shadow-sm ring-1 ring-gold/40 group-hover:ring-gold transition-all shrink-0"
+                  src="/brand/logo-mens.svg"
+                  alt="Any day Logo"
+                  className="w-8 h-8 sm:w-9 sm:h-9 rounded-lg object-cover shadow-sm ring-1 ring-ink/15 group-hover:ring-gold transition-all shrink-0"
                 />
                 <span
                   data-brand-logo
-                  className="font-display text-xl sm:text-2xl tracking-[0.14em] sm:tracking-[0.18em]"
+                  className="font-display text-xl sm:text-2xl font-semibold tracking-[0.18em] text-ink"
                 >
-                  ELAANJI
+                  ANY DAY
                 </span>
-                <span className="hidden sm:block w-5 h-px bg-gold/50 transition-all duration-300 group-hover:w-8" />
+                <span className="hidden sm:block w-5 h-px bg-ink/25 transition-all duration-300 group-hover:w-8 group-hover:bg-ink" />
               </Link>
             </div>
 
             {/* Desktop Nav */}
-            <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
+            <nav className="hidden lg:flex items-center gap-5 xl:gap-7" aria-label="Main navigation">
               {navLinks.map((link) => (
                 <NavLink
                   key={link.label}
                   to={link.to}
+                  end={link.to === '/'}
                   className={({ isActive }) =>
-                    `text-[13px] tracking-wide uppercase transition-colors duration-200 relative py-1 group ${
+                    `text-[12px] tracking-wide uppercase transition-colors duration-200 relative py-1 group whitespace-nowrap ${
                       isActive
-                        ? 'text-oxblood font-medium'
-                        : 'text-ink/75 hover:text-ink'
+                        ? 'text-ink font-semibold'
+                        : 'text-ink/70 hover:text-ink'
                     }`
                   }
                 >
@@ -254,11 +258,11 @@ export function Navbar() {
             <div className="flex items-center justify-between border-b border-paper/15 pb-6">
               <div className="flex items-center gap-2.5">
                 <img
-                  src="/brand/logo-badge.png"
-                  alt="Elaanji Brand Logo"
-                  className="w-8 h-8 rounded-full object-cover ring-1 ring-gold/40 shrink-0"
+                  src="/brand/logo-mens.svg"
+                  alt="Any day Logo"
+                  className="w-8 h-8 rounded-lg object-cover ring-1 ring-paper/20 shrink-0"
                 />
-                <span className="font-display text-2xl tracking-[0.18em] text-paper">ELAANJI</span>
+                <span className="font-display text-2xl font-semibold tracking-[0.18em] text-paper">ANY DAY</span>
               </div>
               <button
                 onClick={() => setMobileMenuOpen(false)}
@@ -270,8 +274,8 @@ export function Navbar() {
             </div>
 
             {/* Background Watermark */}
-            <div className="absolute right-4 bottom-1/4 pointer-events-none select-none opacity-[0.05] text-paper">
-              <p className="font-display text-[160px] leading-none">ए</p>
+            <div className="absolute right-4 bottom-1/4 pointer-events-none select-none opacity-[0.04] text-paper">
+              <p className="font-display text-[120px] leading-none">AD</p>
             </div>
 
             {/* Navigation Links Stagger */}

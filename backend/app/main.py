@@ -67,8 +67,8 @@ openapi_tags = [
 ]
 
 app = FastAPI(
-    title="Elaanji Production E-Commerce API",
-    description="Enterprise-grade REST API for Elaanji luxury saree storefront and administration panel.",
+    title="Any day Production E-Commerce API",
+    description="Enterprise-grade REST API for Any day luxury men's fashion storefront and administration panel.",
     version="1.0.0",
     openapi_tags=openapi_tags,
     docs_url="/docs",

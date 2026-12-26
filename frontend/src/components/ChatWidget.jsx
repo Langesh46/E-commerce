@@ -60,7 +60,7 @@ export function ChatWidget() {
                   <Bot size={18} />
                 </div>
                 <div>
-                  <h3 className="font-display font-medium text-lg leading-none">Elaanji Support</h3>
+                  <h3 className="font-display font-medium text-lg leading-none">Any Day Support</h3>
                   <p className="text-xs text-paper-warm/80 mt-1">We typically reply instantly</p>
                 </div>
               </div>

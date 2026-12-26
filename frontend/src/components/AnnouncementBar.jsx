@@ -4,9 +4,9 @@ import { AnimatePresence, motion } from 'framer-motion'
 
 const MESSAGES = [
   'Free shipping on orders above ₹999',
-  'Handloom & designer sarees · Est. 2024',
-  'Authentic Kanjivaram, Banarasi & more',
-  'Premium finishing with pan-India delivery',
+  'Any day — Modern Men\'s Essentials',
+  'New Season Arrivals · Tailored & Casual',
+  'Pan-India Express Delivery & Easy Returns',
 ]
 
 export function AnnouncementBar() {

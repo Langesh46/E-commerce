@@ -7,6 +7,7 @@ Design choices:
 - Cosine distance (<=> operator) for similarity search
 - Top-k capped at 5 to keep LLM context bounded
 """
+import json
 import logging
 from openai import OpenAI
 from sqlalchemy.orm import Session
@@ -69,12 +70,14 @@ def retrieve_chunks(db: Session, query: str, top_k: int = 5) -> list[dict]:
 
     scored_chunks = []
     for row in results:
+        emb = json.loads(row.embedding) if isinstance(row.embedding, str) else row.embedding
+        meta = json.loads(row.metadata) if isinstance(row.metadata, str) else row.metadata
         # Calculate similarity
-        sim = _cosine_similarity(query_embedding, row.embedding)
+        sim = _cosine_similarity(query_embedding, emb)
         scored_chunks.append({
             "content": row.content,
             "source": row.source,
-            "metadata": row.metadata,
+            "metadata": meta,
             "similarity": float(sim),
         })
 

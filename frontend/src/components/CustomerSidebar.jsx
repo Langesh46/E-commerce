@@ -101,16 +101,16 @@ export function CustomerSidebar() {
               <Sidebar001Header className="flex items-center justify-between">
                 <Link to="/" onClick={() => setIsOpen(false)} className="flex items-center gap-2.5">
                   <img
-                    src="/brand/logo-badge.png"
-                    alt="Elaanji Brand Logo"
-                    className="w-9 h-9 rounded-full object-cover ring-1 ring-gold/40 shadow-sm shrink-0"
+                    src="/brand/logo-mens.svg"
+                    alt="Any day Logo"
+                    className="w-9 h-9 rounded-lg object-cover ring-1 ring-ink/15 shadow-sm shrink-0"
                   />
                   <div>
-                    <span className="font-display text-lg tracking-[0.15em] text-ink block leading-none">
-                      ELAANJI
+                    <span className="font-display text-lg font-semibold tracking-[0.18em] text-ink block leading-none">
+                      ANY DAY
                     </span>
-                    <span className="text-[10px] uppercase tracking-widest2 text-stone block mt-0.5">
-                      The House of Sarees
+                    <span className="text-[10px] uppercase tracking-widest2 text-stone block mt-1">
+                      Modern Men&apos;s Fashion
                     </span>
                   </div>
                 </Link>
@@ -130,44 +130,64 @@ export function CustomerSidebar() {
                 <Sidebar001Section label="Collections">
                   <Sidebar001Item
                     to="/shop"
-                    label="All Sarees"
+                    label="All Clothing"
                     icon={<Layers size={15} />}
                     isActive={location.pathname === '/shop' && !location.search}
                   />
 
-                  <Sidebar001Group label="Heritage Silk" defaultOpen={true} icon={<Gem size={15} />}>
+                  <Sidebar001Group label="Topwear & Outerwear" defaultOpen={true} icon={<Gem size={15} />}>
                     <Sidebar001Item
-                      to="/shop?saree_type=kanjivaram"
-                      label="Kanjivaram Silk"
-                      isActive={currentPath === '/shop?saree_type=kanjivaram'}
+                      to="/shop?category=t-shirts"
+                      label="T-Shirts"
+                      isActive={currentPath === '/shop?category=t-shirts'}
                     />
                     <Sidebar001Item
-                      to="/shop?saree_type=banarasi"
-                      label="Banarasi Brocade"
-                      isActive={currentPath === '/shop?saree_type=banarasi'}
+                      to="/shop?category=shirts"
+                      label="Shirts"
+                      isActive={currentPath === '/shop?category=shirts'}
                     />
                     <Sidebar001Item
-                      to="/shop?saree_type=silk"
-                      label="Pure Silk"
-                      isActive={currentPath === '/shop?saree_type=silk'}
+                      to="/shop?category=hoodies-sweatshirts"
+                      label="Hoodies & Sweatshirts"
+                      isActive={currentPath === '/shop?category=hoodies-sweatshirts'}
+                    />
+                    <Sidebar001Item
+                      to="/shop?category=jackets"
+                      label="Jackets"
+                      isActive={currentPath === '/shop?category=jackets'}
+                    />
+                    <Sidebar001Item
+                      to="/shop?category=ethnic-wear"
+                      label="Ethnic Wear"
+                      isActive={currentPath === '/shop?category=ethnic-wear'}
                     />
                   </Sidebar001Group>
 
-                  <Sidebar001Group label="Weaves & Drapes" defaultOpen={false} icon={<Sparkles size={15} />}>
+                  <Sidebar001Group label="Bottomwear & More" defaultOpen={false} icon={<Sparkles size={15} />}>
                     <Sidebar001Item
-                      to="/shop?saree_type=cotton"
-                      label="Handloom Cotton"
-                      isActive={currentPath === '/shop?saree_type=cotton'}
+                      to="/shop?category=jeans"
+                      label="Jeans"
+                      isActive={currentPath === '/shop?category=jeans'}
                     />
                     <Sidebar001Item
-                      to="/shop?saree_type=designer"
-                      label="Designer Couture"
-                      isActive={currentPath === '/shop?saree_type=designer'}
+                      to="/shop?category=trousers"
+                      label="Trousers"
+                      isActive={currentPath === '/shop?category=trousers'}
                     />
                     <Sidebar001Item
-                      to="/shop?saree_type=chanderi"
-                      label="Chanderi & Organza"
-                      isActive={currentPath === '/shop?saree_type=chanderi'}
+                      to="/shop?category=shorts"
+                      label="Shorts"
+                      isActive={currentPath === '/shop?category=shorts'}
+                    />
+                    <Sidebar001Item
+                      to="/shop?category=accessories"
+                      label="Accessories"
+                      isActive={currentPath === '/shop?category=accessories'}
+                    />
+                    <Sidebar001Item
+                      to="/shop?category=footwear"
+                      label="Footwear"
+                      isActive={currentPath === '/shop?category=footwear'}
                     />
                   </Sidebar001Group>
                 </Sidebar001Section>
@@ -258,7 +278,7 @@ export function CustomerSidebar() {
                   </div>
                 ) : (
                   <div className="flex items-center justify-between text-xs">
-                    <span className="text-stone">Welcome to Elaanji</span>
+                    <span className="text-stone">Welcome to Any day</span>
                     <Link
                       to="/login"
                       onClick={() => setIsOpen(false)}

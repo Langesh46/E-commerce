@@ -1,7 +1,7 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { Heart, Eye } from 'lucide-react'
+import { Heart, Eye, Star } from 'lucide-react'
 import { motion } from 'framer-motion'
-import { formatINR, SAREE_TYPE_LABELS } from '../utils/format'
+import { formatINR } from '../utils/format'
 import { useWishlist } from '../hooks/useWishlist'
 import { useAuth } from '../context/AuthContext'
 import { useToast } from '../context/ToastContext'
@@ -116,14 +116,23 @@ export function ProductCard({ product, priority = false, glow = true, glowColor 
       {/* Info */}
       <div className="space-y-1.5 px-0.5 flex-1 flex flex-col justify-between">
         <div>
-          {product.saree_type && (
-            <p className="text-[10px] text-gold uppercase tracking-widest2 leading-none font-medium mb-1">
-              {SAREE_TYPE_LABELS[product.saree_type] || product.saree_type}
+          {product.category?.name && (
+            <p className="text-[10px] text-stone uppercase tracking-widest2 leading-none font-medium mb-1">
+              {product.category.name}
             </p>
           )}
-          <h3 className="font-display text-sm sm:text-base text-ink leading-snug line-clamp-2 group-hover:text-oxblood transition-colors duration-200">
+          <h3 className="font-display text-sm sm:text-base text-ink leading-snug line-clamp-2 group-hover:text-gold transition-colors duration-200">
             {product.name}
           </h3>
+          {Number(product.average_rating) > 0 && (
+            <div className="flex items-center gap-1 mt-1">
+              <Star size={11} className="fill-ink text-ink" />
+              <span className="text-[11px] font-medium text-ink">{Number(product.average_rating).toFixed(1)}</span>
+              {product.review_count > 0 && (
+                <span className="text-[11px] text-stone">({product.review_count})</span>
+              )}
+            </div>
+          )}
 
           {/* Color Swatches if product has multiple colors */}
           {colorVariants.length > 1 && (

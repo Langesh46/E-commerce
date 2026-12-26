@@ -45,7 +45,7 @@ export function CartPage() {
         </div>
         <h1 className="font-display text-4xl mb-3">Your Cart is Empty</h1>
         <p className="text-stone text-sm mb-8 max-w-xs mx-auto">
-          Browse our collection to find your perfect saree.
+          Browse our collection to find your next essential.
         </p>
         <Link to="/shop" className="btn-primary">
           Shop Now
@@ -173,7 +173,7 @@ function CartRow({ item, updateItem, removeItem, saved }) {
         <div className="flex flex-wrap items-center gap-x-3 gap-y-0.5 mt-0.5 sm:mt-1">
           <p className="text-xs text-stone">
             Color: <span className="text-ink font-medium">{item.variant.color}</span>
-            {item.variant.blouse_size ? ` · Blouse: ${item.variant.blouse_size}` : ''}
+            {item.variant.blouse_size ? ` · Size: ${item.variant.blouse_size}` : ''}
           </p>
           <span className="text-[11px] font-mono text-stone">SKU: {item.variant.sku}</span>
         </div>

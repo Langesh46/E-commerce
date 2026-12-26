@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     # Database
-    database_url: str = "postgresql+psycopg2://garments_user:garments_pass@localhost:5432/garments_db"
+    database_url: str = "mysql+pymysql://garments_user:garments_pass@localhost:3306/garments_db"
 
     # JWT auth
     jwt_secret_key: str = "dev-secret-change-me"
@@ -45,8 +45,8 @@ class Settings(BaseSettings):
     smtp_port: int = 587
     smtp_username: str = ""
     smtp_password: str = ""
-    smtp_from_email: str = "noreply@elaanji.com"
-    smtp_from_name: str = "Elaanji"
+    smtp_from_email: str = "noreply@anyday.in"
+    smtp_from_name: str = "Any day"
     resend_api_key: str = ""
 
     # Store defaults (overridden at runtime by store_settings table once seeded)
@@ -56,7 +56,7 @@ class Settings(BaseSettings):
     environment: str = "development"
     api_v1_prefix: str = "/api/v1"
     log_level: str = "INFO"
-    project_name: str = "Elaanji E-Commerce API"
+    project_name: str = "Any day E-Commerce API"
     app_version: str = "1.0.0"
 
     # NVIDIA NIM (free LLM + Embedding API for chatbot)
@@ -75,4 +75,4 @@ class SettingsProxy:
         return getattr(get_settings(), name)
 
 
-settings = SettingsProxy()
+settings = SettingsProxy()

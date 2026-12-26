@@ -254,14 +254,14 @@ export function LoginPage() {
               {/* Logo & Header */}
               <div className="text-center space-y-2 mb-7">
                 <motion.div
-                  initial={{ scale: 0.6, opacity: 0 }}
+                  initial={{ scale: 0.85, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
-                  transition={{ type: 'spring', duration: 0.8 }}
-                  className="mx-auto w-16 h-16 rounded-full ring-2 ring-gold/40 shadow-gold-glow flex items-center justify-center relative overflow-hidden shrink-0"
+                  transition={{ duration: 0.5 }}
+                  className="mx-auto w-14 h-14 rounded-xl ring-1 ring-paper/20 shadow-luxury flex items-center justify-center overflow-hidden shrink-0 mb-2"
                 >
                   <img
-                    src="/brand/logo-badge.png"
-                    alt="Elaanji Brand Logo"
+                    src="/brand/logo-mens.svg"
+                    alt="Any day Logo"
                     className="w-full h-full object-cover"
                   />
                 </motion.div>
@@ -281,7 +281,7 @@ export function LoginPage() {
                   transition={{ delay: 0.3 }}
                   className="text-stone-light text-xs sm:text-sm tracking-wide"
                 >
-                  Sign in to continue to ELAANJI
+                  Sign in to continue to ANY DAY
                 </motion.p>
               </div>
 

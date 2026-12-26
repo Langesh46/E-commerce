@@ -20,21 +20,21 @@ def sync_schema_columns():
                 missing_statements = []
 
                 if "saree_type" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS saree_type VARCHAR(50)")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN saree_type VARCHAR(50)")
                 if "occasion" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS occasion VARCHAR(50)")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN occasion VARCHAR(50)")
                 if "border_type" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS border_type VARCHAR(120)")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN border_type VARCHAR(120)")
                 if "pallu_style" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS pallu_style VARCHAR(120)")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN pallu_style VARCHAR(120)")
                 if "work_type" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS work_type VARCHAR(120)")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN work_type VARCHAR(120)")
                 if "saree_length_meters" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS saree_length_meters NUMERIC(4, 2) DEFAULT 6.3")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN saree_length_meters NUMERIC(4, 2) DEFAULT 6.3")
                 if "blouse_piece_included" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS blouse_piece_included BOOLEAN DEFAULT true")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN blouse_piece_included BOOLEAN DEFAULT true")
                 if "blouse_stitched" not in existing_cols:
-                    missing_statements.append("ALTER TABLE products ADD COLUMN IF NOT EXISTS blouse_stitched BOOLEAN DEFAULT false")
+                    missing_statements.append("ALTER TABLE products ADD COLUMN blouse_stitched BOOLEAN DEFAULT false")
 
                 for stmt in missing_statements:
                     try:

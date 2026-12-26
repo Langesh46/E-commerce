@@ -1,22 +1,22 @@
 import { useState } from 'react'
 import { ChevronDown } from 'lucide-react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { SAREE_TYPE_LABELS, OCCASION_LABELS } from '../utils/format'
+import { MENS_CATEGORY_LABELS, OCCASION_LABELS } from '../utils/format'
 
-const SAREE_TYPES = Object.entries(SAREE_TYPE_LABELS)
+const MENS_CATEGORIES = Object.entries(MENS_CATEGORY_LABELS)
 const OCCASIONS = Object.entries(OCCASION_LABELS)
 
 const POPULAR_COLORS = [
-  { name: 'Red', hex: '#B91C1C' },
-  { name: 'Green', hex: '#15803D' },
-  { name: 'Pink', hex: '#EC4899' },
-  { name: 'Maroon', hex: '#5C1A22' },
-  { name: 'Royal Blue', hex: '#1D4ED8' },
-  { name: 'Mustard Yellow', hex: '#C9962C' },
-  { name: 'Gold', hex: '#D4AF37' },
-  { name: 'Purple', hex: '#7E22CE' },
-  { name: 'Wine', hex: '#6E2430' },
-  { name: 'Black', hex: '#18181B' },
+  { name: 'Jet Black', hex: '#141414' },
+  { name: 'Warm White', hex: '#F5F3EE' },
+  { name: 'Sand Beige', hex: '#D6C7B2' },
+  { name: 'Charcoal', hex: '#2B2B2B' },
+  { name: 'Midnight Navy', hex: '#1B2432' },
+  { name: 'Olive', hex: '#4A5240' },
+  { name: 'Deep Indigo', hex: '#1E293B' },
+  { name: 'Camel', hex: '#B08968' },
+  { name: 'Espresso', hex: '#3B312B' },
+  { name: 'Stone', hex: '#B8B0A2' },
 ]
 
 function FilterSection({ title, defaultOpen = true, children }) {
@@ -110,15 +110,15 @@ export function ShopFilters({ filters, onChange }) {
         )}
       </div>
 
-      <FilterSection title="Saree Type">
+      <FilterSection title="Category">
         <div className="space-y-0.5">
-          {SAREE_TYPES.map(([value, label]) => (
+          {MENS_CATEGORIES.map(([value, label]) => (
             <FilterRadio
               key={value}
-              name="saree_type"
+              name="category"
               value={value}
-              checked={filters.saree_type === value}
-              onChange={() => toggleValue('saree_type', value)}
+              checked={filters.category === value}
+              onChange={() => toggleValue('category', value)}
               label={label}
             />
           ))}

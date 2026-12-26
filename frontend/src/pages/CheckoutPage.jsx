@@ -126,7 +126,7 @@ export function CheckoutPage() {
         key: rzpOrder.razorpay_key_id,
         amount: rzpOrder.amount_in_paise,
         currency: rzpOrder.currency,
-        name: 'Elaanji',
+        name: 'Any day',
         description: `Order ${order.order_number}`,
         order_id: rzpOrder.razorpay_order_id,
         prefill: { name: user?.name, email: user?.email, contact: user?.phone },

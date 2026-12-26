@@ -155,7 +155,7 @@ export function OrderDetailPage() {
                   <div className="flex-1 min-w-0">
                     <p className="text-sm font-medium truncate">{item.product_name}</p>
                     <p className="text-xs text-stone mt-0.5">
-                      {item.color}{item.size ? ` · Blouse: ${item.size}` : ''} · Qty {item.quantity}
+                      {item.color}{item.size ? ` · Size: ${item.size}` : ''} · Qty {item.quantity}
                     </p>
                   </div>
                   <p className="text-sm font-semibold shrink-0">{formatINR(item.line_total)}</p>

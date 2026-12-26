@@ -64,10 +64,10 @@
   /* ---------- Buttons ---------- */
   .btn-primary {
     @apply relative overflow-hidden inline-flex items-center justify-center gap-2
-           bg-gold-gradient text-ink-deep px-5 sm:px-8 py-3 sm:py-3.5 text-[11px] font-semibold tracking-widest2 uppercase
+           bg-ink text-paper px-5 sm:px-8 py-3 sm:py-3.5 text-[11px] font-semibold tracking-widest2 uppercase
            transition-all duration-300 ease-out transform-gpu cursor-pointer
-           shadow-gold-glow
-           hover:shadow-gold-glow-lg hover:-translate-y-0.5
+           shadow-card
+           hover:bg-ink-deep hover:shadow-luxury hover:-translate-y-0.5
            active:scale-[0.97] disabled:opacity-50 disabled:pointer-events-none disabled:shadow-none;
   }
 

@@ -43,7 +43,7 @@ def chat(
 
     lower_msg = message.lower().strip()
     
-    response_text = "I'm a simple bot right now! Please choose one of the predefined options, or contact support@elaanji.com for complex queries."
+    response_text = "I'm a simple bot right now! Please choose one of the predefined options, or contact support@anyday.in for complex queries."
     
     # Simple Rule-Based Matching
     if "return policy" in lower_msg:

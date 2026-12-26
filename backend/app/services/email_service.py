@@ -171,20 +171,20 @@ def send_password_reset_otp_email(to_email: str, otp: str) -> bool:
 </head>
 <body>
   <div class="container">
-    <div class="logo">ELAANJI<div style="font-size: 10px; letter-spacing: 3px; color: #A16207; margin-top: 5px; font-weight: normal;">THE HOUSE OF SAREES</div></div>
+    <div class="logo">ANY DAY<div style="font-size: 10px; letter-spacing: 3px; color: #A16207; margin-top: 5px; font-weight: normal;">MODERN MEN'S FASHION</div></div>
     <div class="title">Password Reset Code</div>
     <p class="message">Your password reset verification code is:</p>
     <div class="otp-box">{otp}</div>
     <p class="message">This code expires in 5 minutes.</p>
     <p class="message">If you did not request a password reset, you can safely ignore this email.</p>
     <div class="footer">
-      © {current_year} ELAANJI. All rights reserved.
+      © {current_year} ANY DAY. All rights reserved.
     </div>
   </div>
 </body>
 </html>"""
 
-    text_body = f"""ELAANJI: Password Reset Code
+    text_body = f"""ANY DAY: Password Reset Code
 
 Your password reset verification code is:
 

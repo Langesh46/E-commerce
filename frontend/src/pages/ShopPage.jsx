@@ -66,9 +66,9 @@ export function ShopPage() {
 
   useDocumentMeta({
     title: filters.search
-      ? `Search Results for "${filters.search}" | Elaanji`
-      : 'Shop All Sarees | Elaanji',
-    description: 'Browse handpicked Kanjivaram, Banarasi, and designer sarees curated for every occasion.',
+      ? `Search Results for "${filters.search}" | Any day`
+      : 'Shop Men\'s Clothing | Any day',
+    description: 'Explore modern men\'s fashion — t-shirts, shirts, jeans, trousers, jackets, and accessories by Any day.',
   })
 
   const handleFilterChange = (next) => {
@@ -84,9 +84,13 @@ export function ShopPage() {
 
   const activeFilterLabel = filters.search
     ? `Search Results: "${filters.search}"`
-    : filters.saree_type
-    ? `${filters.saree_type.charAt(0).toUpperCase() + filters.saree_type.slice(1)} Sarees`
-    : 'All Sarees'
+    : filters.category
+    ? filters.category.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
+    : filters.filter === 'new-arrivals'
+    ? 'New Arrivals'
+    : filters.filter === 'sale'
+    ? 'Sale'
+    : 'All Clothing'
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10 md:py-14">
@@ -114,7 +118,7 @@ export function ShopPage() {
           </h1>
         </div>
         <p className="text-sm text-stone pb-1">
-          {isLoading ? 'Loading…' : `${data?.total ?? 0} sarees found`}
+          {isLoading ? 'Loading…' : `${data?.total ?? 0} styles found`}
         </p>
       </div>
 
@@ -192,7 +196,7 @@ export function ShopPage() {
         <div className="flex-1 min-w-0">
           {/* Toolbar */}
           <div className="hidden md:flex items-center justify-between mb-8">
-            <p className="text-sm text-stone">{data?.total ?? 0} sarees</p>
+            <p className="text-sm text-stone">{data?.total ?? 0} styles</p>
             <div className="flex items-center gap-3">
               <span className="text-[11px] tracking-widest2 uppercase text-stone">Sort by</span>
               <select
@@ -229,7 +233,7 @@ export function ShopPage() {
           {/* Empty */}
           {!isLoading && !isError && data?.items?.length === 0 && (
             <div className="text-center py-16">
-              <p className="font-display text-2xl mb-3">No sarees found</p>
+              <p className="font-display text-2xl mb-3">No styles found</p>
               <p className="text-stone text-sm mb-6">Try adjusting your filters or browse our full collection.</p>
               <button onClick={() => handleFilterChange({})} className="btn-secondary text-xs">
                 Clear All Filters

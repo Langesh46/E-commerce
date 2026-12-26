@@ -3,7 +3,7 @@ import uuid
 from typing import Optional
 
 from sqlalchemy import String, Text, Numeric, Boolean, Integer, ForeignKey, Enum, Index
-from sqlalchemy.dialects.postgresql import UUID
+from sqlalchemy import Uuid as UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.database import Base
@@ -18,6 +18,7 @@ class ProductStatus(str, enum.Enum):
 
 
 class GenderCategory(str, enum.Enum):
+    men = "men"
     women = "women"
     kids = "kids"
 

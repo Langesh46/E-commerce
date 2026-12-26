@@ -3,21 +3,22 @@ import { Instagram, Facebook, Mail } from 'lucide-react'
 
 const SHOP_LINKS = [
   { label: 'New Arrivals', to: '/shop?filter=new-arrivals' },
-  { label: 'Best Sellers', to: '/shop?sort=best_selling' },
-  { label: 'Kanjivaram', to: '/shop?saree_type=kanjivaram' },
-  { label: 'Banarasi', to: '/shop?saree_type=banarasi' },
+  { label: 'T-Shirts & Shirts', to: '/shop?category=t-shirts' },
+  { label: 'Jeans & Trousers', to: '/shop?category=jeans' },
+  { label: 'Jackets', to: '/shop?category=jackets' },
+  { label: 'Accessories', to: '/shop?category=accessories' },
   { label: 'Sale', to: '/shop?filter=sale' },
 ]
 
 const SUPPORT_LINKS = [
   { label: 'Track Order', to: '/orders' },
   { label: 'Returns', to: '/orders' },
-  { label: 'Contact Us', to: 'mailto:hello@elaanji.com', external: true },
+  { label: 'Contact Us', to: 'mailto:hello@anyday.in', external: true },
 ]
 
 const ABOUT_LINKS = [
   { label: 'Our Story', to: '/' },
-  { label: 'Craft & Heritage', to: '/' },
+  { label: 'Design Ethos', to: '/' },
 ]
 
 export function Footer() {
@@ -35,18 +36,18 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-3 mb-3">
               <img
-                src="/brand/logo-badge.png"
-                alt="Elaanji Brand Logo"
-                className="w-12 h-12 rounded-full object-cover ring-1 ring-gold/40 shadow-gold-glow shrink-0"
+                src="/brand/logo-mens.svg"
+                alt="Any day Logo"
+                className="w-11 h-11 rounded-lg object-cover ring-1 ring-paper/20 shrink-0"
               />
               <div>
-                <h3 className="font-display text-2xl tracking-[0.18em] leading-tight text-paper">ELAANJI</h3>
-                <span className="text-[9px] tracking-widest2 uppercase text-gold-soft/80 block">The House of Sarees</span>
+                <h3 className="font-display text-2xl font-semibold tracking-[0.18em] leading-tight text-paper">ANY DAY</h3>
+                <span className="text-[9px] tracking-widest2 uppercase text-paper/60 block mt-0.5">Modern Men&apos;s Fashion</span>
               </div>
             </div>
             <div className="w-10 h-px bg-gold/50 mb-4" />
             <p className="text-sm text-paper/60 leading-relaxed max-w-[240px]">
-              Handpicked sarees for every occasion: crafted with tradition, delivered with care.
+              Contemporary menswear crafted for everyday confidence: sharp tailoring, elevated basics, and timeless silhouettes.
             </p>
             <div className="flex items-center gap-4 mt-6">
               <a
@@ -68,7 +69,7 @@ export function Footer() {
                 <Facebook size={18} strokeWidth={1.5} />
               </a>
               <a
-                href="mailto:hello@elaanji.com"
+                href="mailto:hello@anyday.in"
                 aria-label="Email"
                 className="text-paper/50 hover:text-gold-soft transition-colors"
               >
@@ -133,10 +134,10 @@ export function Footer() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="max-w-md">
               <p className="text-xs tracking-widest2 uppercase text-gold-soft/70 mb-2">
-                The Elaanji Edit
+                The Any Day Edit
               </p>
               <p className="text-paper/60 text-sm mb-3 leading-relaxed">
-                Subscribe for new arrivals, weaving stories and private previews.
+                Subscribe for new drops, editorial lookbooks, and private member offers.
               </p>
             </div>
             <form onSubmit={(e) => e.preventDefault()} className="flex flex-col sm:flex-row gap-2.5 sm:gap-0 w-full md:w-auto">
@@ -160,7 +161,7 @@ export function Footer() {
 
       {/* Copyright */}
       <div className="border-t border-paper/10 py-5 text-center text-xs text-paper/40 tracking-wide">
-        © {new Date().getFullYear()} ELAANJI · The House of Sarees. All rights reserved.
+        © {new Date().getFullYear()} ANY DAY · Modern Men&apos;s Fashion. All rights reserved.
       </div>
     </footer>
   )

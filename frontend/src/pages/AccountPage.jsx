@@ -4,7 +4,7 @@ import { useAuth } from '../context/AuthContext'
 
 const QUICK_LINKS = [
   { label: 'My Orders', description: 'Track and manage your orders', to: '/orders', icon: Package },
-  { label: 'Wishlist', description: 'Sarees you\'ve saved for later', to: '/wishlist', icon: Heart },
+  { label: 'Wishlist', description: 'Items you\'ve saved for later', to: '/wishlist', icon: Heart },
 ]
 
 export function AccountPage() {
@@ -75,7 +75,7 @@ export function AccountPage() {
               <div>
                 <span className="text-[10px] uppercase tracking-widest text-gold font-bold">Admin Privileges Active</span>
                 <p className="font-display text-lg text-paper mt-0.5">Admin Management Panel</p>
-                <p className="text-xs text-stone-300 mt-1">Manage sarees, stock, orders, customer discounts, and analytics.</p>
+                <p className="text-xs text-stone-300 mt-1">Manage products, stock, orders, customer discounts, and analytics.</p>
               </div>
             </div>
             <Link
